@@ -8,6 +8,7 @@ requirements below; these two are only there so you can start right away.
 |---|---|
 | [`M_Round Face Opening.rfa`](M_Round%20Face%20Opening.rfa) | Round opening — diameter **D** and **Depth** |
 | [`M_Rectangular Opening.rfa`](M_Rectangular%20Opening.rfa) | Rectangular opening — width **b**, height **h** and **Depth** |
+| [`M_IB-BIM Opening Tag.rfa`](M_IB-BIM%20Opening%20Tag.rfa) | One opening tag for both families — shows the height (C.L, O.K or U.K); two types: **With Level** and **Without Level** |
 | [`IB-BIM_Openings_SharedParameters.txt`](IB-BIM_Openings_SharedParameters.txt) | The IB-BIM shared parameters — to add them to your own families |
 | [`IB-BIM_Sample_Openings.rvt`](IB-BIM_Sample_Openings.rvt) | A small sample openings model — to try Openings Cutter in five minutes (section 4) |
 
@@ -32,7 +33,7 @@ The two families here already have all of them.
 **For tags:** the two families also have **REQUIRE ELEVATION** (instance) — which height an opening tag shows:
 **0** = the centre line (C.L), **greater than 0** = the top edge (O.K), **less than 0** = the bottom edge (U.K) —
 for example *C.L = 234*. Default: **0** in the round family, **-1** (bottom edge) in the rectangular family.
-The apps do not use it; it is for your own tags.
+The apps do not use it; it is for tags — such as `M_IB-BIM Opening Tag.rfa` above.
 
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
 > and the apps would take them for openings. The approval parameter belongs in the opening families only.
@@ -49,6 +50,7 @@ Openings Generator, IB-BIM Tools tab). If the model has no opening family of its
 downloaded and loaded into the model. Nothing is installed on the computer.
 
 **By hand:** download the `.rfa` files above, then in the openings model **Insert → Load Family** and choose them.
+The tag `M_IB-BIM Opening Tag.rfa` is loaded this way too; then **Annotate → Tag by Category** on the openings.
 
 **Your own families instead?** Add the parameters from the shared parameter file:
 1. **Manage → Shared Parameters → Browse…** and choose `IB-BIM_Openings_SharedParameters.txt`.
@@ -91,7 +93,7 @@ remove it — never without your choice.
 
 `IB-BIM_Sample_Openings.rvt` holds a few openings — some approved, some waiting for approval — placed on the concrete core walls
 and the slabs of Autodesk's sample model **Snowdon Towers Sample Structural.rvt** (installed with Revit, in
-`C:\Program Files\Autodesk\Revit 2024\Samples`).
+`C:\Program Files\Autodesk\Revit 2024\Samples`). The openings are tagged with `M_IB-BIM Opening Tag.rfa`.
 
 1. Open **Snowdon Towers Sample Structural.rvt** (save a copy under another name if you want to keep the original untouched).
 2. **Insert → Link Revit** → choose `IB-BIM_Sample_Openings.rvt`, **Positioning: Auto – Origin to Origin**.
