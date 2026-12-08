@@ -29,6 +29,10 @@ All files are saved in **Revit 2024** and open in every later version.
 
 The two families here already have all of them.
 
+**For tags:** the two families also have **REQUIRE ELEVATION** (instance) — which height an opening tag shows:
+**0** = the centre, **greater than 0** = the top edge (O.K), **less than 0** = the bottom edge (U.K).
+The apps do not use it; it is for your own tags.
+
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
 > and the apps would take them for openings. The approval parameter belongs in the opening families only.
 
