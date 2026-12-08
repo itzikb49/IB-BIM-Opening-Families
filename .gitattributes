@@ -1,0 +1,5 @@
+# Revit files are binary - never touch their bytes
+*.rfa binary
+*.rvt binary
+# the shared parameter file is UTF-16 (as Revit writes it)
+*.txt binary
