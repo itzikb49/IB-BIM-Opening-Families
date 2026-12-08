@@ -30,7 +30,8 @@ All files are saved in **Revit 2024** and open in every later version.
 The two families here already have all of them.
 
 **For tags:** the two families also have **REQUIRE ELEVATION** (instance) — which height an opening tag shows:
-**0** = the centre, **greater than 0** = the top edge (O.K), **less than 0** = the bottom edge (U.K).
+**0** = the centre line (C.L), **greater than 0** = the top edge (O.K), **less than 0** = the bottom edge (U.K) —
+for example *C.L = 234*. Default: **0** in the round family, **-1** (bottom edge) in the rectangular family.
 The apps do not use it; it is for your own tags.
 
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
