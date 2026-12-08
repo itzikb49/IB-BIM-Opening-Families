@@ -50,7 +50,8 @@ Openings Generator, IB-BIM Tools tab). If the model has no opening family of its
 downloaded and loaded into the model. Nothing is installed on the computer.
 
 **By hand:** download the `.rfa` files above, then in the openings model **Insert → Load Family** and choose them.
-The tag `M_IB-BIM Opening Tag.rfa` is loaded this way too; then **Annotate → Tag by Category** on the openings.
+The tag `M_IB-BIM Opening Tag.rfa` is loaded this way too; then in a plan view **Annotate → Tag All**
+(*Tag All Not Tagged*), tick **Generic Model Tags** and choose this tag — every opening in the view is tagged, none is missed.
 
 **Your own families instead?** Add the parameters from the shared parameter file:
 1. **Manage → Shared Parameters → Browse…** and choose `IB-BIM_Openings_SharedParameters.txt`.
