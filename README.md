@@ -59,6 +59,9 @@ The tag `M_IB-BIM Opening Tag.rfa` is loaded this way too; then in a plan view *
    *Approved* (and *Declined*, *SOURCE ELEMENT ID*, *ELEMENT ID*), set each one as **Instance**.
 3. **Load into Project** — keep the existing values.
 
+To use the tag `M_IB-BIM Opening Tag.rfa` with your own families, add them also the parameters of the group
+*IB-BIM Openings - Tag* (the tag reads them; *PREFIX CHR*, *SEPARATE CHR* and *ELEV PREFIX* are text set by a formula in the family).
+
 Or let **Prepare Families** do it: it checks your families and adds the missing parameters (only parameters — your families
 keep working exactly as before).
 
