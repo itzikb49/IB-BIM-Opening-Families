@@ -91,7 +91,8 @@ remove it — never without your choice.
 and the slabs of Autodesk's sample model **Snowdon Towers Sample Structural.rvt** (installed with Revit, in
 `C:\Program Files\Autodesk\Revit 2024\Samples`).
 
-1. Open **Snowdon Towers Sample Structural.rvt** (save a copy under another name if you want to keep the original untouched).
+1. Open **Snowdon Towers Sample Structural.rvt** and **Save As** a copy in a folder of your own — the Samples folder is
+   read-only, and the original stays untouched.
 2. **Insert → Link Revit** → choose `IB-BIM_Sample_Openings.rvt`, **Positioning: Auto – Origin to Origin**.
 3. **IB-BIM Tools → Openings Cutter.** The first run checks the openings link; then the preview shows what will be done:
    the approved openings are added and cut, the others are listed as waiting for approval.
