@@ -41,7 +41,7 @@ ticked = **Hebrew** — *Ø 8" שרוול בקיר*. The family sets *OPENING DE
 Openings Generator writes *HOST ELEMENT NAME* in the same language.
 
 > **Placing openings by hand?** Fill **HOST ELEMENT NAME** yourself — *Wall*, *Floor*, *Beam* (or *קיר*, *תקרה*, *קורה*
-> when Heb is ticked). Openings Generator fills it for you; on an opening placed by hand it stays empty, and the tag then
+> when Heb is ticked) — the tag shows exactly what you write. Openings Generator fills it for you; on an opening placed by hand it stays empty, and the tag then
 > ends with a lone "in" (or "ב"). Tip: select several openings at once and fill it for all of them in **Properties**.
 
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
