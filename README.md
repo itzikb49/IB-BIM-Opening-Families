@@ -8,7 +8,7 @@ requirements below; these two are only there so you can start right away.
 |---|---|
 | [`M_Round Face Opening.rfa`](M_Round%20Face%20Opening.rfa) | Round opening — diameter **D** and **Depth** |
 | [`M_Rectangular Opening.rfa`](M_Rectangular%20Opening.rfa) | Rectangular opening — width **b**, height **h** and **Depth** |
-| [`M_IB-BIM Opening Tag.rfa`](M_IB-BIM%20Opening%20Tag.rfa) | One opening tag for both families — shows the height (C.L, O.K or U.K); two types: **With Level** and **Without Level** |
+| [`M_IB-BIM Opening Tag.rfa`](M_IB-BIM%20Opening%20Tag.rfa) | One opening tag for both families — shows the height (C.L, T.L or I.L); two types: **With Level** and **Without Level** |
 | [`IB-BIM_Openings_SharedParameters.txt`](IB-BIM_Openings_SharedParameters.txt) | The IB-BIM shared parameters — to add them to your own families |
 | [`IB-BIM_Sample_Openings.rvt`](IB-BIM_Sample_Openings.rvt) | A small sample openings model — to try Openings Cutter in five minutes (section 4) |
 
@@ -31,8 +31,8 @@ All files are saved in **Revit 2024** and open in every later version.
 The two families here already have all of them.
 
 **For tags:** the two families also have **REQUIRE ELEVATION** (instance) — which height an opening tag shows:
-**0** = the centre line (C.L), **greater than 0** = the top edge (O.K), **less than 0** = the bottom edge (U.K) —
-for example *C.L = 234*. Default: **0** in the round family, **-1** (bottom edge) in the rectangular family.
+**0** = the centre line (C.L), **greater than 0** = the top (T.L), **less than 0** = the bottom (I.L) —
+for example *C.L = 234*. Default: **0** in the round family, **-1** (bottom, I.L) in the rectangular family.
 The apps do not use it; it is for tags — such as `M_IB-BIM Opening Tag.rfa` above.
 
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
