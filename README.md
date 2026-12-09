@@ -8,7 +8,7 @@ requirements below; these two are only there so you can start right away.
 |---|---|
 | [`M_Round Face Opening.rfa`](M_Round%20Face%20Opening.rfa) | Round opening — diameter **D** and **Depth** |
 | [`M_Rectangular Opening.rfa`](M_Rectangular%20Opening.rfa) | Rectangular opening — width **b**, height **h** and **Depth** |
-| [`M_IB-BIM Opening Tag.rfa`](M_IB-BIM%20Opening%20Tag.rfa) | One opening tag for both families — shows the height (C.L, T.L or I.L); two types: **With Level** and **Without Level** |
+| [`M_IB-BIM Opening Tag.rfa`](M_IB-BIM%20Opening%20Tag.rfa) | One opening tag for both families — size, description, host, height (C.L, T.L or I.L), and **Comments** when filled; two types: **With Level** and **Without Level** |
 | [`IB-BIM_Openings_SharedParameters.txt`](IB-BIM_Openings_SharedParameters.txt) | The IB-BIM shared parameters — to add them to your own families |
 | [`IB-BIM_Sample_Openings.rvt`](IB-BIM_Sample_Openings.rvt) | A small sample openings model — to try Openings Cutter in five minutes (section 4) |
 
