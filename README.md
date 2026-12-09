@@ -40,6 +40,10 @@ The apps do not use it; it is for tags — such as `M_IB-BIM Opening Tag.rfa` ab
 ticked = **Hebrew** — *Ø 8" שרוול בקיר*. The family sets *OPENING DESCRIPTION* and *HOST PREFIX CHR* by its formulas, and
 Openings Generator writes *HOST ELEMENT NAME* in the same language.
 
+> **Placing openings by hand?** Fill **HOST ELEMENT NAME** yourself — *Wall*, *Floor*, *Beam* (or *קיר*, *תקרה*, *קורה*
+> when Heb is ticked). Openings Generator fills it for you; on an opening placed by hand it stays empty, and the tag then
+> ends with a lone "in" (or "ב"). Tip: select several openings at once and fill it for all of them in **Properties**.
+
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
 > and the apps would take them for openings. The approval parameter belongs in the opening families only.
 
