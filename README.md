@@ -8,7 +8,6 @@ requirements below; these two are only there so you can start right away.
 |---|---|
 | [`M_Round Face Opening.rfa`](M_Round%20Face%20Opening.rfa) | Round opening — diameter **D** and **Depth** |
 | [`M_Rectangular Opening.rfa`](M_Rectangular%20Opening.rfa) | Rectangular opening — width **b**, height **h** and **Depth** |
-| [`M_IB-BIM Opening Tag.rfa`](M_IB-BIM%20Opening%20Tag.rfa) | One opening tag for both families — size, description, host, height (C.L, T.L or I.L), and **Comments** when filled; two types: **With Level** and **Without Level** |
 | [`IB-BIM_Openings_SharedParameters.txt`](IB-BIM_Openings_SharedParameters.txt) | The IB-BIM shared parameters — to add them to your own families |
 | [`IB-BIM_Sample_Openings.rvt`](IB-BIM_Sample_Openings.rvt) | A small sample openings model — to try Openings Cutter in five minutes (section 4) |
 
@@ -30,19 +29,8 @@ All files are saved in **Revit 2024** and open in every later version.
 
 The two families here already have all of them.
 
-**For tags:** the two families also have **REQUIRE ELEVATION** (instance) — which height an opening tag shows:
-**0** = the centre line (C.L), **greater than 0** = the top (T.L), **less than 0** = the bottom (I.L) —
-for example *C.L = 234*. Default: **0** in the round family, **-1** (bottom, I.L) in the rectangular family.
-The apps do not use it; it is for tags — such as `M_IB-BIM Opening Tag.rfa` above.
-
-**English or Hebrew:** one tag serves both families, in two languages. The language is set by **Heb** in each family
-(Yes/No, **type** parameter — *Edit Type*), not in the tag. Default: not ticked = **English** — *Ø 8" sleeve in Wall*;
-ticked = **Hebrew** — *Ø 8" שרוול בקיר*. The family sets *OPENING DESCRIPTION* and *HOST PREFIX CHR* by its formulas, and
-Openings Generator writes *HOST ELEMENT NAME* in the same language.
-
-> **Placing openings by hand?** Fill **HOST ELEMENT NAME** yourself — *Wall*, *Floor*, *Beam* (or *קיר*, *תקרה*, *קורה*
-> when Heb is ticked) — the tag shows exactly what you write. Openings Generator fills it for you; on an opening placed by hand it stays empty, and the tag then
-> ends with a lone "in" (or "ב"). Tip: select several openings at once and fill it for all of them in **Properties**.
+The families also carry information parameters (size, description, host, level, elevation) from the IB-BIM shared
+parameter file — you can show them in tags and schedules of your own.
 
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
 > and the apps would take them for openings. The approval parameter belongs in the opening families only.
@@ -59,17 +47,12 @@ Openings Generator, IB-BIM Tools tab). If the model has no opening family of its
 downloaded and loaded into the model. Nothing is installed on the computer.
 
 **By hand:** download the `.rfa` files above, then in the openings model **Insert → Load Family** and choose them.
-The tag `M_IB-BIM Opening Tag.rfa` is loaded this way too; then in a plan view **Annotate → Tag All**
-(*Tag All Not Tagged*), tick **Generic Model Tags** and choose this tag — every opening in the view is tagged, none is missed.
 
 **Your own families instead?** Add the parameters from the shared parameter file:
 1. **Manage → Shared Parameters → Browse…** and choose `IB-BIM_Openings_SharedParameters.txt`.
 2. Open your opening family (**Edit Family**) → **Family Types → New Parameter → Shared parameter → Select…**, choose
    *Approved* (and *Declined*, *SOURCE ELEMENT ID*, *ELEMENT ID*), set each one as **Instance**.
 3. **Load into Project** — keep the existing values.
-
-To use the tag `M_IB-BIM Opening Tag.rfa` with your own families, add them also the parameters of the group
-*IB-BIM Openings - Tag* (the tag reads them; *PREFIX CHR*, *SEPARATE CHR* and *ELEV PREFIX* are text set by a formula in the family).
 
 Or let **Prepare Families** do it: it checks your families and adds the missing parameters (only parameters — your families
 keep working exactly as before).
@@ -106,7 +89,7 @@ remove it — never without your choice.
 
 `IB-BIM_Sample_Openings.rvt` holds a few openings — some approved, some waiting for approval — placed on the concrete core walls
 and the slabs of Autodesk's sample model **Snowdon Towers Sample Structural.rvt** (installed with Revit, in
-`C:\Program Files\Autodesk\Revit 2024\Samples`). The openings are tagged with `M_IB-BIM Opening Tag.rfa`.
+`C:\Program Files\Autodesk\Revit 2024\Samples`).
 
 1. Open **Snowdon Towers Sample Structural.rvt** (save a copy under another name if you want to keep the original untouched).
 2. **Insert → Link Revit** → choose `IB-BIM_Sample_Openings.rvt`, **Positioning: Auto – Origin to Origin**.
