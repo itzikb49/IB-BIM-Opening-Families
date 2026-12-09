@@ -35,6 +35,11 @@ The two families here already have all of them.
 for example *C.L = 234*. Default: **0** in the round family, **-1** (bottom, I.L) in the rectangular family.
 The apps do not use it; it is for tags — such as `M_IB-BIM Opening Tag.rfa` above.
 
+**English or Hebrew:** one tag serves both families, in two languages. The language is set by **Heb** in each family
+(Yes/No, **type** parameter — *Edit Type*), not in the tag. Default: not ticked = **English** — *Ø 8" sleeve in Wall*;
+ticked = **Hebrew** — *Ø 8" שרוול בקיר*. The family sets *OPENING DESCRIPTION* and *HOST PREFIX CHR* by its formulas, and
+Openings Generator writes *HOST ELEMENT NAME* in the same language.
+
 > **Not as a project parameter.** A project parameter is bound to every Generic Model in the project (hangers, supports…),
 > and the apps would take them for openings. The approval parameter belongs in the opening families only.
 
