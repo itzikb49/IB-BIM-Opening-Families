@@ -1,0 +1,11 @@
+# Revit working files - never uploaded
+*_backup/
+Revit_temp/
+*.0001.rvt
+*.0002.rvt
+*.0003.rvt
+*.0001.rfa
+*.0002.rfa
+*.0003.rfa
+*.log
+*.slog
